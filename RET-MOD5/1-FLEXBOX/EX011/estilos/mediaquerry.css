@@ -1,0 +1,61 @@
+@media screen and (min-width: 768px) and (max-width: 992px){
+    header {
+        margin-bottom: 10px;
+    }
+
+    header h1 {
+        text-align: left;
+        padding: 5px 0px;
+        
+    }
+
+    header nav {
+        flex-flow: row wrap;
+        justify-content: start;
+        
+    }
+
+    header a {
+        margin-right: 10px;
+    }
+
+    main {
+        width: 700px;
+        margin: auto;
+    }
+
+    main h2 {
+        text-align: left;
+    }
+}
+
+@media screen and (min-width: 993px) {
+    header {
+        margin-bottom: 10px;
+    }
+
+    header h1 {
+        text-align: left;
+        padding: 5px 0px;
+        
+    }
+
+    header nav {
+        display: flex;
+        flex-flow: row wrap;
+    }
+
+    header a {
+        margin-right: 10px;
+        
+    }
+
+    main {
+        width: 900px;
+        margin: auto;
+    }
+
+    main h2 {
+        text-align: left;
+    }
+}

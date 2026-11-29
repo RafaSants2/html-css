@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="estilos/style.css">
+    <link rel="stylesheet" href="estilos/mediaquerry.css">
+</head>
+<body>
+    <header>
+        <h1>Meu site</h1>
+        <nav>
+            <a href="#">Opção 1</a>
+            <a href="#">Opção 2</a>
+            <a href="#">Opção 3</a>
+            <a href="#">Opção 4</a>
+            <a href="#">Opção 5</a>
+            <a href="#">Opção 6</a>
+        </nav>
+    </header>
+    <main>
+        <h2>Texte de flexbox</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quas praesentium nesciunt atque nostrum alias ex excepturi quis soluta fuga odio quibusdam, aperiam autem ducimus maxime voluptates quae nam! Sint, ducimus. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sed assumenda cum at doloremque ex suscipit ut error, excepturi velit optio odio reiciendis voluptatem consequatur, magni et qui iusto? Sint, recusandae.</p>
+
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur consectetur reiciendis exercitationem error, tempore velit vitae laudantium amet alias ipsum distinctio, quod earum aliquam cum aliquid. Asperiores odio a tempore?</p>
+    </main>
+
+<!--
+    
+Aplicando no CSS ->
+       ELEMENTO PAI:
+            - Display: flex; -> como dito anteriormente, é colocado somente no pai/contêiner.
+            - flex-direction -> usado para definir a forma como seus itens serão colocados (row, column, row-reverse, column-reverse...).
+            - flex-wrap -> mexe com o comportamento do container pai, tendo as configurações:
+            nowrap (PADRÃO), wrap & wrap reverse.
+            + flex-flow -> forma simplificada de escrever flex-direction + flex-wrap.
+            - justify-content: mexe com o alinhamento do container em relação ao MAIN-AXIS
+            - Align-items:  mexe com o alinhamento do container em relação ao CROSS-AXIS
+            - Align-content: mexe com o alinhamento dos elementos EMPACOTADOS do container no CROSS-AXIS (se usa com "wrap"/"wrap-reverse")
+
+       ELEMENTO FILHO:       
+            - order: com ele posso mudar a ordem de um item de forma crescente (do menor ao maior). 
+            - align-self: propriedade que se aplica a cada um dos itens no sentido do eixo-transversal/cross-axis.  
+            - flex-basis: se usa para definir o tamanho de um elemento, seja com auto (padrão) ou usando pixeis (px).    
+            - flex-grow: se usa para definir o quanto um item pode crescer.
+            - flex-shrink: se usa para definir o quanto um item pode diminuir.
+            + flex: forma simplificada de flex-grow + flex-shrink + flex-grow, tendo também:
+                flex: auto flex-grow (1) + flex-shrink (1) + flex-basis (auto)
+                flex: none flex-grow (0) + flex-shrink (0) + flex-basis (auto)
+                flex: initial
+                flex-grow (0) + flex-shrink (1) + flex-basis (auto)
+
+-->
+</body>
+</html>
