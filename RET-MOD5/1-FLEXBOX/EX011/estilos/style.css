@@ -29,14 +29,12 @@ header h1 {
     color: white;
     text-shadow: 1px 1px 2px black;
     padding: 10px;
-    border: 1px solid black;
     flex: 0 0 200px
     
 }
 
 header nav {
     display: flex;
-    border: 1px solid black;
     flex-flow: row wrap;
     justify-content: flex-end;
 
@@ -66,6 +64,7 @@ main {
     margin: 10px;
     padding: 10px;
     border-radius: 10px;
+    
 }
 
 main h2 {

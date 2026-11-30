@@ -1,7 +1,35 @@
+@media screen and (max-width: 767px) {
+    header, header nav {
+        flex-flow: column wrap;
+    }
+
+    header h1 {
+        flex-basis: 50px;
+    }
+
+    header a {
+        width: 90vw;
+    }
+}
+
 @media screen and (min-width: 768px) and (max-width: 992px){
-    
+    header {
+        margin-bottom: 10px;
+    }
+
+    main {
+        width: 600px;
+        margin: auto;
+    }
 }
 
 @media screen and (min-width: 993px) {
-    
+    header {
+        margin-bottom: 10px;
+    }
+
+    main {
+        width: 800px;
+        margin: auto;
+    }
 }
