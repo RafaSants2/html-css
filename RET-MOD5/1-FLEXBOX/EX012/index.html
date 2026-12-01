@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="normal">
+        <h1>Exemplo de conteúdo flexível</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eligendi similique commodi ex, doloribus vitae atque numquam, nemo quas accusantium qui consequatur iure consequuntur! Consequuntur recusandae cupiditate doloremque reprehenderit architecto hic. Lorem ipsum dolor sit amet consectetur adipisicing elit. Aut adipisci dignissimos odit dolorem culpa! A labore, optio dolore perferendis quia necessitatibus ut aliquid incidunt deserunt, in cumque totam rerum sunt.</p>
+    </header>
+    <main>
+        <section class="flex-content">
+            <article class="media-text">
+                <div class="text">
+                    <h2>Elemento Media -> Text</h2>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Nesciunt suscipit tempora culpa aliquam non odit! Nostrum labore odio aspernatur, expedita amet rem voluptatem incidunt repellendus. Ullam fuga explicabo ad cum! Lorem ipsum dolor sit, amet consectetur adipisicing elit. Autem deleniti itaque similique error est qui doloribus voluptate, unde ab nobis neque consequatur iure, iusto eum exercitationem quibusdam nihil quidem aspernatur.</p>
+                </div>
+                <div class="media">
+                    <img src="../../../DESAFIOS/img/dragon_city_logo.png" alt="">
+                </div>
+            </article>
+            <article class="text-media">
+                <div class="text">
+                    <h2>Elemento Text -> Media</h2>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga modi blanditiis sapiente, magni fugit officiis voluptatem cum accusamus alias impedit debitis</p>
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Dolorem minus doloremque id enim necessitatibus error sequi dicta quo iusto velit. Iste fuga repellendus, commodi voluptate ullam natus sint totam adipisci.</p>
+                </div>
+                <div class="media">
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/VBGMnFHRqcY?si=6LbjQVodvA_EXkK2" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </article>
+        </section>
+        
+        <section class="normal">
+            <h2>Conteúdo normal</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Consequatur maiores nihil cum autem illum sit, sint vero. Velit asperiores necessitatibus rerum quidem, tenetur tempora excepturi officiis quae inventore, unde quod. Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore quam ut quis dolorum odit amet veniam odio quasi laudantium eaque illum hic ad ratione aliquid, illo dolorem quia, expedita obcaecati.</p>
+        </section>
+    </main>
+
+<!-- Aplicando no CSS ->
+ 400px 400px
+       ELEMENTO PAI:
+            - Display: flex; -> como dito anteriormente, é colocado somente no pai/contêiner.
+            - flex-direction -> usado para definir a forma como seus itens serão colocados (row, column, row-reverse, column-reverse...).
+            - flex-wrap -> mexe com o comportamento do container pai, tendo as configurações:
+            nowrap (PADRÃO), wrap & wrap reverse.
+            + flex-flow -> forma simplificada de escrever flex-direction + flex-wrap.
+            - justify-content: mexe com o alinhamento do container em relação ao MAIN-AXIS
+            - Align-items:  mexe com o alinhamento do container em relação ao CROSS-AXIS
+            - Align-content: mexe com o alinhamento dos elementos EMPACOTADOS do container no CROSS-AXIS (se usa com "wrap"/"wrap-reverse")
+
+       ELEMENTO FILHO:       
+            - order: com ele posso mudar a ordem de um item de forma crescente (do menor ao maior). 
+            - align-self: propriedade que se aplica a cada um dos itens no sentido do eixo-transversal/cross-axis.  
+            - flex-basis: se usa para definir o tamanho de um elemento, seja com auto (padrão) ou usando pixeis (px).    
+            - flex-grow: se usa para definir o quanto um item pode crescer.
+            - flex-shrink: se usa para definir o quanto um item pode diminuir.
+            + flex: forma simplificada de flex-grow + flex-shrink + flex-grow, tendo também:
+                flex: auto flex-grow (1) + flex-shrink (1) + flex-basis (auto)
+                flex: none flex-grow (0) + flex-shrink (0) + flex-basis (auto)
+                flex: initial
+                flex-grow (0) + flex-shrink (1) + flex-basis (auto)
+-->
+</body>
+</html>
