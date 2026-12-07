@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<!--
+    Propriedades de container para Grid ->
+        O que veremos:
+            - Display: grid;
+            - grid-template-columns
+            - grid-template-rows
+            - grid-gap
+
+        - Imaginemos uma grad container de 3x3, ou seja, 3x tracks de coluna e 3x tracks de linha, tendo um total de 4x grid lines.
+
+        display: grid -> é o que faz o container ser um grid-container, fazendo com que automáticamente o que estiver dentro dessa grade seja grid-itens.
+
+        grid-template-columns: se usa principalmente para definir a quantidade de colunas que eu desejo dentro do meu container. Se eu colocar "grid-template-columns: auto auto;", eu vou estar criando duas colunas dentro do meu grid-container e com o mesmo tamanho.
+
+        grid-template-rows: define a altura de cada linha nos itens. Se eu colocar "grid-template-rows: 100px 100px 100px", eu vou estar dizendo que cada track-row vai ter 100px de altura.
+
+        grid-gap: cria um espaço entre os itens
+
+        
+
+    APLICANDO NO CSS ->>>
+        ELEMENTO PAI:
+            - display: grid;
+
+            - grid-template-columns -> usado para criar colunas e configurá-las no meu grid-container
+
+            - grid-template-rows -> define a altura de cada linha nos itens
+
+            - grid-gap -> cria um espaço entre os itens.
+
+
+    grid tracks -> Itens na mesma linha do inicio até o final da grade tanto de maneira vertical como horizontal.
+
+            - Os grid lines verticais e horizontais podem ser numerados. Se for verticalmente, será da esquerda à direita de forma positiva, se for de forma negativa, da direita à esquerda com números negativos. O mesmo ocorre com grid lines horizontais, sendo de cima pra baixo de forma positiva e de baixo pra cima de forma negativa.
+
+        row track -> track deitada/trilho da linha deitada
+
+        column track -> track de coluna/trilho de coluna
+
+        grid lines -> linhas entre os itens e elementos (NÃO AS CONFUNDA COM "ROW").
+
+        grid area -> conjunto de itens agrupados.
+
+        gap -> configura milimetricamente o tamanho de cada item dentro da minha área    
+-->
+</body>
+</html>
