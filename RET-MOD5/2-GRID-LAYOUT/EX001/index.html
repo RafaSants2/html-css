@@ -20,15 +20,33 @@
 
         Então: a grade é o container-pai, e as areás formadas pelos cruzamentos das linhas verticais e horizontais são os itens de grade/grid item
 
-        tracks -> Quando eu tenho vários itens na mesma linha e esses itens vão desde o início da grade até o final da grade tanto de maneira horizontal como de maneira vertical, nós também temos um nome especial para isso, sendo o "grid track".
+        !!! grid tracks -> Quando eu tenho vários itens na mesma linha e esses itens vão desde o início da grade até o final da grade tanto de maneira horizontal como de maneira vertical, nós também temos um nome especial para isso, sendo o "grid track".
 
-        row track -> quando eu tenho uma track deitada/trilho da linha deitada, chamamos de "row track"
+        !!! row track -> quando eu tenho uma track deitada/trilho da linha deitada, chamamos de "row track"
 
-        column track -> quando eu tenho uma track de coluna/trilho de coluna, chamamos de "column track"
+        !!! column track -> quando eu tenho uma track de coluna/trilho de coluna, chamamos de "column track"
 
-        grid lines -> quando temos as linhas entre os itens, nós as chamamos de "grid lines" (NÃO AS CONFUNDA COM "ROW"). 
+        !!! grid lines -> quando temos as linhas entre os itens/elementos, nós as chamamos de "grid lines" (NÃO AS CONFUNDA COM "ROW"). 
 
-            grid lines
+            grid lines -> Elas podem ser verticais, que são aquelas que delimitam as colunas, e elas são numeradas, sendo sempre alinhadas da sua esquerda para sua direita. A linha mais à esquerda será numerada como um/1, e a última linha sendo a mais próxima à direita que, no nosso exemplo de 6x6, acaba sendo a sétima linha. 
+            
+            Obviamente temos também as grid lines horizontais, que delimitam as linhas, e elas são numeradas sempre de cima para baixo.
+
+            Então: temos 6x tracks de linha e coluna, tendo com isso 7x grid lines tanto de forma vertical como horizontal.
+
+        - A númeração das grid lines podem ser POSITIVAS ou NEGATIVAS.
+            Exemplo: no exemplo de uma grade 6x6 que temos, o primeiro número numerado em uma grid line vertical começando à esquerda seria  o Um/1, enquanto o último a direita seria o sete/7, porém, a última numeração também pode se chamar de menos um/- 1, sendo então o primeiro número nuemrado de forma NEGATIVA, terminando com o número menos sete/- 7 á esquerda. O mesmo ocorre com as grid lives horizontais, sendo númeras então de forma negativa de baixo pra cima (-1, -2, -3... -7).
+
+            Então:
+                Forma POSITIVA (grid line vertical) ->
+                    1, 2, 3, 4, 5, 6, 7
+                
+                Forma NEGATIVA (grid line vertical) ->
+                    -7, -6, -5, -4, -3, -2, -1
+
+        - Como dito anteriormente, quando pego um conjunto de itens e os trato como um agrupamento, os chamamos de "grid area"
+
+        - Também podemos usar o grid gap/gap, que permite configurar milimetricamente o tamanho de cada item dentro da minha área
 -->
 </body>
 </html>
