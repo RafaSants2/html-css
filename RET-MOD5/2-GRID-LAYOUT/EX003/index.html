@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+
+<!--
+    Propriedades de container para grids (parte 2):
+        align-items;
+        justify-items;
+        align-content;
+        justify-content.
+
+        ! Sempre que trabalharmos com grid, usamos tanto o align-items como o align-content, a gente vai estar trabalhando com o alinhamento VERTICAL, ou seja, de cima pra baixo/de baixo pra cima.
+
+        ! Se trabalhar com o alinhamento HORIZONTAL, da esquerda à direita/ da direita à esquerda, usaremos tanto o justify-items como o justify-content
+
+        ! Para alinhar items, lembre-se do align-ITEMS e justify-ITEMS
+        ! Para alinhar os items como um todo de forma agrupada, lembre-se do align-CONTENT e justify-CONTENT.
+
+        * Imaginemos um grid container 3x3
+
+        !!! align-items:
+            normal/stretch ->
+                Por padrão, ele é configurado com "normal", que seria o mesmo que por "strech", tendo como objetivo esticar os ITENS (e não o conjunto todo) verticalmente até caber dentro da grade
+            
+            start -> pega todos os itens e os deixa na parte de cima / ponto inicial de item da grade
+
+            center -> pega todos os itens e deixa centralizado em cada item da grade
+
+            end -> pega todos os itens e dexa na parte de baixo / ponto final de cada item da grade
+
+        !!! justify-items:
+            normal/stretch -> Assim como align-items, o strech também é um valor padrão, porém o esticamento é feito em cada ITEM (e não no conjunto) HORIZONTALMENTE até caber dentro da grade
+
+            start -> pega todos os itens e deixa à esquerda / ponto inicial de cada item da grade
+
+            center -> pega todos os itens e deixa horizontalmente centralizado em cada item da grade
+
+            end -> pega todos os itens e deixa à direita / ponto final de cada item da grade
+
+        !!! align-content:
+            start -> por padrão, o align-content tem o valor start, o que faz com que o conjunto da obra esteja na parte de cima / ponto inicial (quando eu falo conjunto da obra, me refiro como exemplo a todos os itens dentro de uma caixa, é essa caixa que será movido quando se usa align-content e justify-content)
+
+            center -> faz com que o conjunto esteja centralizado verticalmente.
+
+            end -> faz com que o conjunto esteja na parte de baixo / ponto final
+
+            space-between -> separa o conjunto por linhas fazendo com que a primeira linha contendo os itens estejam coladas na parte de cima, a segunda linha centralizada, e a última linha colada na parte de baixo, deixando um espaço milimetricamente calculado entre a linha centralizada / no meio.
+
+            space-evenly -> se baseie no valor space-between para entender essa; a diferença é que a linha de cima e de baixo não estarão mais coladas, só que o espaço acima, abaixo e no meio estarão iguais
+
+            space-around -> o espaço de cima e o de baixo serão iguais, enquanto que o espaço entre a linha do meio terá o dobro de espaço em comparação ao espaço de cima e de baixo
+
+        !!! justify-content:
+
+    APLICANDO NO CSS ->>>
+        ELEMENTO PAI:
+            - display: grid;
+
+            - grid-template-columns -> usado para criar colunas e configurá-las no meu grid-container
+
+            - grid-template-rows -> define a altura de cada linha nos itens
+
+            - grid-gap -> cria um espaço entre os itens.
+
+
+    grid tracks -> Itens na mesma linha do inicio até o final da grade tanto de maneira vertical como horizontal.
+
+            - Os grid lines verticais e horizontais podem ser numerados. Se for verticalmente, será da esquerda à direita de forma positiva, se for de forma negativa, da direita à esquerda com números negativos. O mesmo ocorre com grid lines horizontais, sendo de cima pra baixo de forma positiva e de baixo pra cima de forma negativa.
+
+    row track -> track deitada/trilho da linha deitada
+    column track -> track de coluna/trilho de coluna
+    grid lines -> linhas entre os itens e elementos (NÃO AS CONFUNDA COM "ROW").
+    grid area -> conjunto de itens agrupados.
+    gap -> configura milimetricamente o tamanho de cada item dentro da minha área     
+-->
+</body>
+</html>
