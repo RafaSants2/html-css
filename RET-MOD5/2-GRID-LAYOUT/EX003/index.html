@@ -7,7 +7,9 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div id="grid-container">
+        
+    </div>
 
 <!--
     Propriedades de container para grids (parte 2):
@@ -33,7 +35,7 @@
 
             center -> pega todos os itens e deixa centralizado em cada item da grade
 
-            end -> pega todos os itens e dexa na parte de baixo / ponto final de cada item da grade
+            end -> pega todos os itens e deixa na parte de baixo / ponto final de cada item da grade
 
         !!! justify-items:
             normal/stretch -> Assim como align-items, o strech também é um valor padrão, porém o esticamento é feito em cada ITEM (e não no conjunto) HORIZONTALMENTE até caber dentro da grade
@@ -58,16 +60,30 @@
             space-around -> o espaço de cima e o de baixo serão iguais, enquanto que o espaço entre a linha do meio terá o dobro de espaço em comparação ao espaço de cima e de baixo
 
         !!! justify-content:
+            start -> faz com que o conjunto fique à esquerda / ponto inicial horizontalmente
+
+            center -> faz com que o conjunto fique centralizado horizontalmente
+
+            end -> faz com que o conjunto fique à direita / ponto final horizontalmente
+
+            space-between -> separa o conjunto por linhas, deixando a primeira linha colada á esquerda, a última linha colada à direita enquanto a segunda linha fica no meio entre espaços iguais.
+            
+            space-evenly -> se baseie usando o valor between, onde a única diferença é que a primeira e última linha terão também espaços aonde estavam coladas com um espaçamento igual ao que a segunda linha possui entre ela (segunda linha).
+
+            space-around -> parecido com o space-evenly, tendo como diferença que os espaços entre a segunda linha possuem o dobro de espaço que a primeira e última linha.
+
+
 
     APLICANDO NO CSS ->>>
         ELEMENTO PAI:
             - display: grid;
-
             - grid-template-columns -> usado para criar colunas e configurá-las no meu grid-container
-
             - grid-template-rows -> define a altura de cada linha nos itens
-
-            - grid-gap -> cria um espaço entre os itens.
+            - gap -> cria um espaço entre os itens.
+            - align-items (ALINHA ITEMS VERTICALMENTE)
+            - justify-items (ALINHA ITEMS HORIZONTALMENTE)
+            - align-content (ALINHA CONJUNTO VERTICALMENTE)
+            - justify-content (ALINHA CONJUNTO HORIZONTALMENTE)
 
 
     grid tracks -> Itens na mesma linha do inicio até o final da grade tanto de maneira vertical como horizontal.
