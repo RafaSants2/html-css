@@ -10,11 +10,80 @@
     
 
 <!--
+    Simplificando as coisas com Grid Layout
+        - função repeat()
+        - unidade fraction
+
+    * Usemos como exemplo uma grade 3x3 com:
+        div.container {
+            display: grid;
+            grid-template-columns: auto auto auto;
+            grid-template-rows: 100px 100px 100px
+        }
+
+    Função repeat() ->
+        - No lugar de dizer "grid-template-columns: auto, auto, auto", eu posso usar a função "repeat()" para criar também três colunas, sendo então:
+            grid-template-columns: repeat(3 [quantidade de colunas que quero], auto);
+
+        - Da mesma forma, posso mudar "grid-template-rows: 100px 100px 100px" por:
+            grid-template-rows: repeat(3, 100px);
+
+        | Primeira forma pós "repeat()":
+            div.container {
+            display: grid;
+            grid-template-columns: repeat(3, auto);
+            grid-template-rows: repeat(3, 100px);
+        }
+
+        | Segunda forma pós "repeat()" com grid-template:
+            div.container {
+            display: grid;
+            grid-template: repeat(3, 100px) / repeat(3, auto);
+        }
+
+    Unidade fraction/fracional ->
+
+        - Imagine um grid-container com 1500px de largura com essas propriedades:
+            ! grid-template-columns: repeat(3, auto); 
+                (criando 3 colunas no grid-container com 500px de largura cada, isso porque eu defini a largura de cada coluna como automática)
+
+            - Porém, podemos substituir "auto" por um valor melhor, sendo o "1fr": 
+                ! grid-template-columns: repeat(3, 1fr) OU 1fr 1fr 1fr;
+
+        - Sempre que usarmos frações em grid-template-columns e grid-template-rows, vamos fazer obviamente uma conta básica. Ou seja: se eu criei um grid-container com 1500px de largura, e eu usei um grid-template-columns com três frações de 1fr, cada uma terá o equivalente a 500px de largura
+
+        - Então quando usar grid, use fraction/frações no lugar de "auto".
+
+        - Seguindo o exemplo de um grid-container com 1500px de largura, imaginemos que nosso  grid-template-columns seja:
+            | grid-template-columns: 1fr(375px) 2fr(750px) 1fr(375px);
+
+            - nesse caso, ainda teriamos 3 colunas, porém um total de 4 frações, se dividirmos 1500px por 4fr, daria 375px, então a primeira e a última coluna teriam 375px de largura, enquanto a coluna do meio teria o dobro, visto que possui 2fr, tendo então o equivalente a 750px
+        
+        Usando valores diferentes:
+            Seguimos com o exemplo de grid-containe com 1500px, mas com esse grid-template-columns:
+                | grid-template-columns: 100px 20% 1fr 1fr;
+
+                - Nesse caso, usamos nesse grid-template-columns com 4 colunas os pixeis, porcengatem e frações.
+
+                ! A primeira possui um valor em pixeis, sendo então 100px;
+                ! A segunda coluna possui um valor em porcentagem, sendo então 20% de 1500px do meu grid-container, o que seria o mesmo que dizer 300px;
+                ! A terceira e quarta coluna possuem 1fr. Como a primeira possui 100px e a segunda 20% que seria 300px, sobraram então 1100px fazendo com que a terceira e quarta coluna dividissem esse espaço restante por 2fr, o que seria então 550px.
+
+                Ou seja: 
+                     grid-template-columns: 100px 20% repeat(2, 1fr);
+
+                É o mesmo que dizer:
+                    grid-template-columns: 100px 20%(300px) 1fr(550px) 1fr(550px);
+
+                !!! Usar medidas diferentes não é tão recomendável, o melhor é que seja tudo feito com fractions/frações
+
     APLICANDO NO CSS ->>>
             ELEMENTO PAI:
                 - display: grid;
                 - grid-template-columns -> usado para criar colunas e configurá-las no meu grid-container
+                    - repeat (usado para repetir as colunas, porém escrevendo menos)
                 - grid-template-rows -> define a altura de cada linha nos itens
+                    - repeat (usado para repetir as linhas, porém escrevendo menos)
                 - gap -> cria um espaço entre os itens.
                 - align-items (ALINHA ITEMS VERTICALMENTE)
                 - justify-items (ALINHA ITEMS HORIZONTALMENTE)
@@ -22,11 +91,12 @@
                 - justify-content (ALINHA CONJUNTO HORIZONTALMENTE)
                 - grid-auto-row -> define a altura de cada linha criada dentro do meu grid, evitando celulás fora do meu grid explicito.
                 - grid-auto-column -> não é tão usado, mas segue uma lógica similiar ao de grid-auto-row, porém com colunas.
+                - unidade fraction (usado em grid-template-columns e grid-template-rows ou em sua simplificação) -> a medida mais usada é com "1fr"/fraction, mas também possui "auto", por "px" e por porcentagem "%"
 
                 SIMPLIFICADORES:
                     place-items = align-items + justify-items (EX: end center;)
                     place-content = align-content + justify-content (EX: start space-between;)
-                    grid-template = grid-template-rows + grid-template-columns (EX: 100px 100px 100px / auto auto auto;)
+                    grid-template = grid-template-rows + grid-template-columns (EX: repeat(3, 100px) / repeat(3, auto);)
 
 
         grid tracks -> Itens na mesma linha do inicio até o final da grade tanto de maneira vertical como horizontal.
