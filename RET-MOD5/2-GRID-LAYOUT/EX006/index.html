@@ -7,9 +7,34 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    
+    <div id="pai">
+        <div class="filhos" id="caixa1">caixa 1</div>
+        <div class="filhos" id="caixa2">caixa 2</div>
+        <div class="filhos" id="caixa3">caixa 3</div>
+    </div>
 
 <!--
+    Propriedades de itens para grid
+        - grid-row-start
+        - grid-row-end        
+        - grid-column-start
+        - grid-column-end
+
+    Vamos usar como exemplo uma grade 4x3, ou seja, com quatro colunas e com três linhas, usando essa configuração:
+        .container {
+            display: grid;
+            grid-template-rows: repeat(3, 100px);
+            grid-template-columns: repeat(4, 1fr);
+        }
+
+        - Se eu tenho uma grade 4x3, isso significa que de forma EXPLICITA, posso colocar até 12 itens. Lembre-se que: se eu tenho 4 colunas, então tenho 5 grid-lines em verticalmente, e se eu tenho 3 rows, então eu terei 4 grid-lines horizontalmente
+
+    - Para enumerar as linhas/row, eu vou de cima para baixo (usando números positivos) ou de baixo pra cima (usando números negativos)
+
+    - Para enumerar as colunas/columns, é feito da esquerda a direita (usando números positivos) ou da direita a esquerda (usando números negativos).
+
+    - Sabendo disso, vamos supor que eu tenha 3 elementos, sendo o primeiro elemento ocupando toda a primeira linha/row, enquanto o segundo e terceiro começando da segunda até a terceira linha, porém com o mesmo tamanho, como pode ser feito isso?
+    
     APLICANDO NO CSS ->>>
             ELEMENTO PAI:
                 - display: grid;
@@ -31,6 +56,9 @@
                     place-items = align-items + justify-items (EX: end center;)
                     place-content = align-content + justify-content (EX: start space-between;)
                     grid-template = grid-template-rows + grid-template-columns (EX: repeat(3, 100px) / repeat(3, auto);)
+                
+            ELEMENTO FILHO:
+                -
 
 
         grid tracks -> Itens na mesma linha do inicio até o final da grade tanto de maneira vertical como horizontal.
