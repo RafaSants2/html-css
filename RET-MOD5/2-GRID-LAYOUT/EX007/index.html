@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shorthands para itens</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="container">
+        <div class="topo">Topo</div>
+        <div class="menu">Menu</div>
+        <div class="main">
+            <section>Principal</section>
+            <section>Secundario</section>
+        </div>
+        <div class="rodape">Rodape</div>
+    </div>
+
+<!--
+    Shorthands para itens:
+        - span (conceito de expansão de colunas ou de linhas)
+        - grid-row
+        - grid-column
+        - grid-area
+
+        * Usemos como exemplo um container-grid 4x3
+
+        span:
+            - vamos supor que eu tenha um elemento com:
+                grid-row-start: 1;
+                grid-column-start 1:
+                grid-row-end: 4;
+                grid-column-end: 3;
+
+                pra eu chegar até o valor que eu coloquei no grid-row-end, que foi "4", eu tive que "pular 3 casas", visto que começa na primeira, pulando a segunda, a terceira e, por fim, chegando na quarta linha numerada, com "span", eu posso usá-lo para dizer quantas casas eu quero expandir, que no nosso exemplo foram 3 casas, sendo então dessa maneira:
+                    grid-row-start: 1
+                    grid-column-start: 1
+                    grid-row-end: span 3;
+                    grid-column-end: span 2;
+
+                visualmente não muda nada, mas é uma outra forma de se usar o grid-column-end e grid-row-end.
+
+    APLICANDO NO CSS ->>>
+            ELEMENTO PAI:
+                - display: grid;
+                - grid-template-columns -> usado para criar colunas e configurá-las no meu grid-container
+                    - repeat (usado para repetir as colunas, porém escrevendo menos)
+                - grid-template-rows -> define a altura de cada linha nos itens
+                    - repeat (usado para repetir as linhas, porém escrevendo menos)
+                - gap -> cria um espaço entre os itens.
+                - align-items (ALINHA ITEMS VERTICALMENTE)
+                - justify-items (ALINHA ITEMS HORIZONTALMENTE)
+                - align-content (ALINHA CONJUNTO VERTICALMENTE)
+                - justify-content (ALINHA CONJUNTO HORIZONTALMENTE)
+                - grid-auto-row -> define a altura de cada linha criada dentro do meu grid, evitando celulás fora do meu grid explicito.
+                - grid-auto-column -> não é tão usado, mas segue uma lógica similiar ao de grid-auto-row, porém com colunas.
+                - unidade fraction (usado em grid-template-columns e grid-template-rows ou em sua simplificação) -> a medida mais usada é com "1fr"/fraction, mas também possui "auto", por "px" e por porcentagem "%"
+                - grid-auto-flow -> por padrão vem com "row", que faz com que os itens adicionados sejam por linhas, se for em coluna, ai usa "columm".
+
+                SIMPLIFICADORES:
+                    place-items = align-items + justify-items (EX: end center;)
+                    place-content = align-content + justify-content (EX: start space-between;)
+                    grid-template = grid-template-rows + grid-template-columns (EX: repeat(3, 100px) / repeat(3, auto);)
+                
+            ELEMENTO FILHO:
+                - grid-row-start
+                - grid-row-end        
+                - grid-column-start
+                - grid-column-end
+                * USADOS PARA ENUMERAR ITENS/ELEMENTOS HORIZONTALMENTE E/OU VERTICALMENTE
+                - span -> ao invés de definir o inicio e o final de uma linha ou coluna, posso definir o inicio e qual vai ser a EXPANSÃO dele, isso usando "span".
+
+                SIMPLIFICADORES:
+                    - grid-row = grid-row-start + grid-row-end (EX: 1 / span 3);
+                    - grid-column = grid-column-start + grid-column-end (EX: 1 / span 2);
+                    - grid-area = grid-row + grid-column (EX: grid-area: 1 / 1 / 4 / 3;)
+                        PARA ENTENDER MELHOR:
+                            grid-area: 1 (grid-row-start) / 1 (grid-column-start) / 4 (grid-row-end) / 3 (grid-column-end);
+
+
+        grid tracks -> Itens na mesma linha do inicio até o final da grade tanto de maneira vertical como horizontal.
+
+                - Os grid lines verticais e horizontais podem ser numerados. Se for verticalmente, será da esquerda à direita de forma positiva, se for de forma negativa, da direita à esquerda com números negativos. O mesmo ocorre com grid lines horizontais, sendo de cima pra baixo de forma positiva e de baixo pra cima de forma negativa.
+
+        row track -> track deitada/trilho da linha deitada
+        column track -> track de coluna/trilho de coluna
+        grid lines -> linhas entre os itens e elementos (NÃO AS CONFUNDA COM "ROW").
+        grid area -> conjunto de itens agrupados.
+        gap -> configura milimetricamente o tamanho de cada item dentro da minha área 
+
+-->
+
+</body>
+</html>
