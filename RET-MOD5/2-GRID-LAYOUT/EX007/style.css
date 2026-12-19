@@ -36,7 +36,11 @@ div#container {
 .main {
     background-color: rgb(172, 104, 235);
     grid-area: 3 / 1 / -2 / -1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
 }
+
+
 
 .rodape {
     background-color: black;
