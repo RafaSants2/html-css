@@ -11,15 +11,19 @@ html {
 }
 
 body {
-    width: 100vw;
-    height: 100vh;
+   width: 100vw;
+   height: 100vh;
+   
 }
 
 div#container {
     display: grid;
     border: 1px solid black;
-    grid-template: 100px 50px 400px 50px / 2fr 1fr;
+    grid-template: 100px 50px 1fr 50px / 2fr 1fr;
     text-align: center;
+    gap: 5px;
+    width: 100vw;
+    height: 100vh;
 }
 
 .topo {
