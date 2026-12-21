@@ -22,7 +22,7 @@ div#container-pai {
     height: 100vh;
     display: grid;
     grid-template-columns: 3% 1fr 3%;
-    grid-template-rows: 55px 1fr 50px;
+    grid-template-rows: 55px 1fr auto;
 }
 
 header#cabecalho {
@@ -125,6 +125,49 @@ main#main {
     margin-top: 35px;
 }
 
+hr {
+    grid-area: 2 / 1 / 3 / 4;
+    border: 1px solid red;
+}
+
 footer#rodape {
     grid-area: 3 / 2 / -1 / -2;
+}
+
+footer#rodape nav#links {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+}
+
+nav#links div.grid-row {
+    display: flex;
+    flex-direction: row;
+}
+
+nav#links img.logo-efuhub-rodape {
+    width: 150px;
+    height: 110px;
+}
+
+nav#links img.img-google-play {
+    width: 207px;
+    height: 80px;
+}
+
+nav#links img.img-app-store {
+    width: 207px;
+    height: 80px;
+}
+
+nav#links img.img-playwire {
+    margin-top: 20px;
+    width: 200px;
+    height: 56px;
+}
+
+nav#links a.redes-sociais {
+   font-size: 20px;
+   color: rgb(100, 100, 110);
 }
