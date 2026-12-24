@@ -10,10 +10,68 @@
   --fundo-card
 */
 
-
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+:root {
+  --fundo-principal: #f5f5f5;
+  --texto: #222222;
+  --texto-inverso: #ffffff;
+  --destaque: #0077ff;
+  --destaque-inverso: #66bbff;
+  --fundo-card: #ffffff;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  line-height: 1.5em;
+  background-color: var(--fundo-principal);
+  color: var(--texto);
+}
+
+div#container-pai {
+  display: grid;
+  grid-template-columns: 3% minmax(0, 1fr) 3%;
+ 
+}
+
+header {
+  background-color: var(--destaque);
+  color: var(--texto);
+  padding: 10px;
+  display: flex;
+  justify-content: end;
+  align-content: center;
+  grid-column: 1 / -1;
+}
+
+nav#menu ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+} 
+
+nav#menu a {
+  color: var(--texto-inverso);
+  text-decoration: none;
+  padding: 12px 15px;
+  font-weight: 600px;
+  border-radius: 50%;
+  transition: background-color 0.7s, color 0.7s; /*CRIA UMA TRANSIÇÃO NO BACKGROUND-COLOR & COLOR COM DURAÇÃO*/
+}
+
+nav#menu a:hover {
+  background-color: var(--destaque-inverso);
+  color: var(--destaque);
+}
+
+main {
+  grid-column: 2 / 3;
+}
+
+footer {
+  grid-column: 2 / 3;
 }
