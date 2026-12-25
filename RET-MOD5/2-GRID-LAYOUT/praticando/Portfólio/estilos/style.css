@@ -70,6 +70,59 @@ nav#menu a:hover {
 
 main {
   grid-column: 2 / 3;
+  display: grid;
+  grid-template-columns: auto 90vw auto;
+  
+  margin-top: 20px;
+}
+
+section#ficha {
+  background-color: var(--fundo-card);
+  padding: 20px;
+  border-radius: 8px;
+  grid-column: 2 / 3;
+  margin-bottom: 20px;
+}
+
+section#ficha img.foto {
+  width: 200px;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid var(--fundo-card);
+  outline: 5px solid var(--destaque);
+  display: block;
+  margin: auto;
+  margin-bottom: 15px;
+}
+
+section#ficha h1 {
+  color: var(--destaque);
+  margin: 15px 0px;
+  font-size: 1.5em;
+}
+
+div#social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  align-items: center;
+  font-size: 1.6em;
+  margin-top: 15px;
+}
+
+div#social a {
+  color: var(--destaque);
+  transition: color 0.7s;
+}
+
+div#social a:hover {
+  color: var(--destaque-inverso);
+}
+
+section#detalhes {
+  grid-column: 2 / 3;
+  background-color: var(--fundo-card);
 }
 
 footer {
